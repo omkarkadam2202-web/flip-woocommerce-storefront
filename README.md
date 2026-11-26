@@ -16,12 +16,11 @@ A full-featured e-commerce web application built on **WordPress** and **WooComme
 ## Screenshots
 | Homepage | Shop & Sidebar Filters |
 | :---: | :---: |
-| ![Homepage](screenshots/01-homepage.png) | ![Shop Filters](screenshots/02-shop-filters.png) |
+| ![Homepage](screenshots/01-homepage.png.png) | ![Shop Filters](screenshots/02-shop-filters.png.png) |
 
 | Variable Product & PHP Dispatch Hook | Admin Orders & Coupon Tracking |
 | :---: | :---: |
-| ![Product Swatches](screenshots/03-variable-product-swatches.png) | ![Orders](screenshots/04-checkout-and-orders.png) |
-
+| ![Product Swatches](screenshots/03-variable-product-swatches.png.png) | ![Orders](screenshots/04-checkout-and-orders.png.png) |
 ## Installation (Child Theme)
 1. Download or clone this repository and zip the `astra-child` folder.
 2. In WordPress Admin, go to **Appearance > Themes > Add New > Upload Theme** (requires the parent **Astra** theme and **WooCommerce** plugin).
